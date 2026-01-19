@@ -1,0 +1,12 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+/* adding google font css */
+h1{
+  font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400px;
+  font-style: normal;
+}
+
